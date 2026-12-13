@@ -31,7 +31,7 @@ jobs:
       # The `v5` tag it used to name still points at a June-2024 major-tag commit made
       # *before* v5.5.3 shipped — a name that stopped meaning "latest v5" without anyone
       # here noticing is the argument for pinning, so the pin is v5.5.3 itself.
-      - uses: amannn/action-semantic-pull-request@2252a14e810aa9b85c2d560bd7070c802206ecf6 # v6.1.2
+      - uses: amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5 # v6.1.4
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
